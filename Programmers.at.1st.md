@@ -4,5 +4,5 @@
  - [@_a__sanさん](https://twitter.com/_a__san)
  - [@mironalさん](https://twitter.com/mironal)
  - みろなるさんの会社の人
- - [@ch3coohさん](https://twitter.com/ch3cooh)
+ - ~~[@ch3coohさん](https://twitter.com/ch3cooh)~~
  - [@tmytさん](https://twitter.com/tmyt)
