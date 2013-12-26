@@ -6,3 +6,4 @@
  - みろなるさんの会社の人
  - ~~[@ch3coohさん](https://twitter.com/ch3cooh)~~
  - [@tmytさん](https://twitter.com/tmyt)
+ - [@psideさん](https://twitter.com/pside)
