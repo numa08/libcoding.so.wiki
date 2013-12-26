@@ -1,5 +1,4 @@
 # Live Coding de Night
-===
 
 Coding、それはプログラマの呼吸である。
 
