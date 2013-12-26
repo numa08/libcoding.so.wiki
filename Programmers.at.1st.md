@@ -7,3 +7,4 @@
  - ~~[@ch3coohさん](https://twitter.com/ch3cooh)~~
  - [@tmytさん](https://twitter.com/tmyt)
  - [@psideさん](https://twitter.com/pside)
+ - [@shurabaPさん](https://twitter.com/shurabaP)
