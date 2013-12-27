@@ -28,6 +28,12 @@ Live Coding de Nightはライブコーディングのイベントだ。普段仕
 
 後日[Zussar](http://www.zusaar.com/)で募集を行う。
 
+## Be Social!!!
+
+[@mktakuya](https://twitter.com/mktakuya/)のように、当日参加できない残念なヤツのためにも、***#libcodingso***で会場の様子をツイートしてくれ。
+
+会場にいるヤツらも、いないヤツらも、ひとつになって楽しい夜にしよう。
+
 ## Where and When ??
 
  - 2014/01/31(Fri)
