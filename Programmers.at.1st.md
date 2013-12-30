@@ -2,8 +2,12 @@
 
  - [@bilyakudanさん](https://twitter.com/bilyakudan)
  - [@_a__sanさん](https://twitter.com/_a__san)
- - [@mironalさん](https://twitter.com/mironal)
- - みろなるさんの会社の人
+ - [@mironalさん](https://twitter.com/mironal) with みろなるさんの会社の人(僕の会社じゃない＞＜)
+    - タイトル：未定
+    - 言語/フレームワーク：未定
+    - 内容：未定(複数人で取っ替え引っ替えわけの分からんことをしたい)
+    - 時間：15分くらい?
+    - 未定すぎてｽﾏｿ
  - ~~[@ch3coohさん](https://twitter.com/ch3cooh)~~
  - [@tmytさん](https://twitter.com/tmyt)
  - [@psideさん](https://twitter.com/pside)
