@@ -9,6 +9,11 @@
  - [@psideさん](https://twitter.com/pside)
  - [@shurabaPさん](https://twitter.com/shurabaP)
  - [@penguin2716さん](https://twitter.com/penguin2716)
+   - タイトル：作れる！mikutterプラグイン
+   - 言語/フレームワーク：Ruby，mikutter DSL
+   - 内容：mikutterとEmacsを使って，簡単な解説を入れながらRubyでプラグインを作ります．
+   - 時間：15分くらい？
+  
 
 ### パフォーマンス内容
 
@@ -19,4 +24,3 @@
  - 使う言語、フレームワークetc...
  - 内容
  - 時間
-
