@@ -1,6 +1,11 @@
 ### ライブコーディングをやりそうな人たち
 
  - [@bilyakudanさん](https://twitter.com/bilyakudan)
+    - タイトル: ライブコーディングで作るライブチャット
+    - 言語とか: JavaScript/HTML/Sinatra/peer.js/etc...
+    - 内容: ライブコーディングでよくあるライブチャットを作ります
+    - 時間: 15~20分くらい？(計ってない)
+    - 備考: 論文提出の関係上会場に行かずに失踪するかもしれませんすみません
  - [@_a__sanさん](https://twitter.com/_a__san)
  - [@mironalさん](https://twitter.com/mironal) with みろなるさんの会社の人(僕の会社じゃない＞＜)
     - タイトル：未定
