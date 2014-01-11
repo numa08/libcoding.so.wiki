@@ -7,7 +7,7 @@
     - 時間: 15~20分くらい？(計ってない)
     - 備考: 論文提出の関係上会場に行かずに失踪するかもしれませんすみません
  - [@_a__sanさん](https://twitter.com/_a__san)
- - [@mironalさん](https://twitter.com/mironal) + 2人
+ - [@mironalさん + 3人 : 変な人達](https://twitter.com/mironal)
     - タイトル：未定
     - 言語/フレームワーク：未定
     - 内容：未定(複数人で取っ替え引っ替えわけの分からんことをしたい)
