@@ -7,12 +7,11 @@
     - 時間: 15~20分くらい？(計ってない)
     - 備考: 論文提出の関係上会場に行かずに失踪するかもしれませんすみません
  - [@_a__sanさん](https://twitter.com/_a__san)
- - [@mironalさん + 3人 : 変な人達](https://twitter.com/mironal)
-    - タイトル：未定
-    - 言語/フレームワーク：未定
-    - 内容：未定(複数人で取っ替え引っ替えわけの分からんことをしたい)
-    - 時間：15分くらい?
-    - 未定すぎてｽﾏｿ
+ - [@mironalさん + 3人 : チーム変な人達](https://twitter.com/mironal)
+    - タイトル：目と耳と肌で感じる開発体制
+    - 言語/フレームワーク：Objective-C
+    - 内容：[コベリン](http://covelline.com/) の開発スタイルで黙々と開発します. MC付き.
+    - 時間：20分くらい
  - ~~[@ch3coohさん](https://twitter.com/ch3cooh)~~
  - [@tmytさん](https://twitter.com/tmyt)
  - [@psideさん](https://twitter.com/pside)
