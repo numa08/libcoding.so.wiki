@@ -21,6 +21,10 @@
  - [@tmytさん](https://twitter.com/tmyt)
  - [@psideさん](https://twitter.com/pside)
  - [@shurabaPさん](https://twitter.com/shurabaP)
+   - タイトル：WORLD と UTAU 音源で始める歌声合成
+   - 言語/フレームワーク：C++ / Qt
+   - 内容：テキストファイルから歌声合成みたいな何かを作りたい
+   - 時間：15分くらいにしたい(時間計ってやばそうならネタ変えます)
  - [@penguin2716さん](https://twitter.com/penguin2716)
    - タイトル：作れる！mikutterプラグイン
    - 言語/フレームワーク：Ruby，mikutter DSL
