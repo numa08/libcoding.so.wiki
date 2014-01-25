@@ -20,6 +20,10 @@
  - ~~[@ch3coohさん](https://twitter.com/ch3cooh)~~
  - [@tmytさん](https://twitter.com/tmyt)
  - [@psideさん](https://twitter.com/pside)
+   - タイトル：AngularJSで誰得(?)APIと戯れる
+   - 言語/フレームワーク：AngularJS(HTML,JavaScript)
+   - 内容：AngularJSを使ってWebAPIと戯れたいです
+   - 時間：15分〜20分くらい？（まだ計測してないです＞＜；）
  - [@shurabaPさん](https://twitter.com/shurabaP)
    - タイトル：WORLD と UTAU 音源で始める歌声合成
    - 言語/フレームワーク：C++ / Qt
