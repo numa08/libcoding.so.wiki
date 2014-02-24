@@ -3,3 +3,4 @@
  - パフォーマンスは１チーム２０分で頼む
  - 入れ替え込みの時間だ
  - 言語やフレームワークは自由にやってくれ
+ - パフォーマンスの内容はhttps://github.com/numa08/libcoding.soをフォークして、[source/_posts/2014-02-25-pre-2nd.markdown](https://github.com/numa08/libcoding.so/blob/master/source/_posts/2014-02-25-pre-2nd.markdown)の内容を編集して、numa08にプルリクエストを投げてくれ。
