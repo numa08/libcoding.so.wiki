@@ -11,4 +11,5 @@
  - [@mironal](https://twitter.com/mironal)
  - [@pside](https://twitter.com/pside)
  - [@noir_neo](https://twitter.com/noir_neo)
- - [@ch3cooh](https://twitter.com/ch3cooh) 
+ - ~~[@ch3cooh](https://twitter.com/ch3cooh)~~
+ - [@_a__san](https://twitter.com/_a__san)
