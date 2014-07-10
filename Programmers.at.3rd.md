@@ -12,6 +12,7 @@
 
  - [みろなるさん](https://twitter.com/mironal)
  - [ねおさん](https://twitter.com/noir_neo)
+ - [けいまさん](https://twitter.com/pside)
 
 <!--
  - [@bilyakudanさん](https://twitter.com/bilyakudan)
