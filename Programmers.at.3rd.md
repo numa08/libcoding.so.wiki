@@ -1,5 +1,7 @@
 ## Live Coding de Night #3 
 
+[Zussar](https://github.com/numa08/libcoding.so/wiki/Programmers.at.3rd#performers)
+
 今回は一人4000円の参加費がかかります。よろしくお願いします。
 
 パフォーマンス時間は1人15～20分程度。入れ替えを含みません。
