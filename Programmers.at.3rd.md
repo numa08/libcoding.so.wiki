@@ -10,6 +10,7 @@
 
 パフォーマンス内容をこのWikiに書いていってください。テンプレートは編集画面を開くと見えます。
 
+ - [みろなるさん](https://twitter.com/mironal)
  - [ねおさん](https://twitter.com/noir_neo)
 
 <!--
