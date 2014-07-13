@@ -15,7 +15,8 @@
  - [みろなるさん](https://twitter.com/mironal)
  - [ねおさん](https://twitter.com/noir_neo)
  - [けいまさん](https://twitter.com/pside)
- - [神速さｓん](https://twitter.com/sinsoku_listy)
+ - [神速さん](https://twitter.com/sinsoku_listy)
+
 <!--
  - [@bilyakudanさん](https://twitter.com/bilyakudan)
     - タイトル: ライブコーディングで作るライブチャット
