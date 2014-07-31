@@ -16,12 +16,13 @@
  - [ねおさん](https://twitter.com/noir_neo)
  - [けいまさん](https://twitter.com/pside)
  - [神速さん](https://twitter.com/sinsoku_listy)
-- [@bilyakudanさん](https://twitter.com/bilyakudan)
+ - [@bilyakudanさん](https://twitter.com/bilyakudan)
     - タイトル: golang
     - 言語とか: golang
     - 内容: golang
     - 時間: 20分
     - 備考: golang
+
 <!--
  - [@bilyakudanさん](https://twitter.com/bilyakudan)
     - タイトル: ライブコーディングで作るライブチャット
