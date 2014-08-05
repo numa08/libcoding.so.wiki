@@ -26,6 +26,11 @@
     - 時間: 20分
     - 備考: java
  - [神速さん](https://twitter.com/sinsoku_listy)
+    - タイトル: rubyのgemの更新
+    - 言語とか: ruby
+    - 内容: rspecのテストを追加したり、gemをアップデートしたり。
+    - 時間: 20分くらい
+    - 備考: [@numa08さんのtwilog](http://twilog.org/numa08)を解析するコードを書くのと悩んだけど、gemにしました
  - [@bilyakudanさん](https://twitter.com/bilyakudan)
     - タイトル: golang
     - 言語とか: golang
