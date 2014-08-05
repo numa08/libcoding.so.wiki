@@ -20,6 +20,11 @@
     - 備考: obj-c
  - [ねおさん](https://twitter.com/noir_neo)
  - [けいまさん](https://twitter.com/pside)
+    - タイトル: java
+    - 言語とか: java
+    - 内容: java
+    - 時間: 20分
+    - 備考: java
  - [神速さん](https://twitter.com/sinsoku_listy)
  - [@bilyakudanさん](https://twitter.com/bilyakudan)
     - タイトル: golang
