@@ -13,6 +13,11 @@
 パフォーマンス内容をこのWikiに書いていってください。テンプレートは編集画面を開くと見えます。
 
  - [みろなるさん](https://twitter.com/mironal)
+    - タイトル: obj-c
+    - 言語とか: obj-c
+    - 内容: obj-c
+    - 時間: 20分
+    - 備考: obj-c
  - [ねおさん](https://twitter.com/noir_neo)
  - [けいまさん](https://twitter.com/pside)
  - [神速さん](https://twitter.com/sinsoku_listy)
