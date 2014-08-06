@@ -19,6 +19,11 @@
     - 時間: 20分
     - 備考: obj-c
  - [ねおさん](https://twitter.com/noir_neo)
+    - タイトル: またしてもミクさんにエロイことを
+    - 言語とか: JavaScript
+    - 内容: ブラウザ上でセクハラします
+    - 時間: 20分
+    - 備考: 準備が間に合わなかったらAndroidで……
  - [けいまさん](https://twitter.com/pside)
     - タイトル: java
     - 言語とか: java
