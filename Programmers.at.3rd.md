@@ -1,6 +1,6 @@
 ## Live Coding de Night #3 
 
-[Zussar](https://github.com/numa08/libcoding.so/wiki/Programmers.at.3rd#performers)
+[Zussar](http://www.zusaar.com/event/6467007)
 
 今回は一人4000円の参加費がかかります。よろしくお願いします。
 
