@@ -13,14 +13,14 @@
     - 備考: （その他の連絡事項とか）
 -->
 
- - [みろなる またの名を 山口 CIO またの名を ドールおじさん](https://twitter.com/mironal)
-    - タイトル: slack と hubot で bot 作って戯れよう
-    - 言語とか: :coffee: 
-    - 内容: ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞) ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
-    - 20分 ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
-    - 備考: （その他の連絡事項とか)
-      - ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
-      - 弊社 [covelline, LLC.](http://covelline.com/)
+ - [:beers: みろなる またの名を 山口 CIO またの名を ドールおじさん](https://twitter.com/mironal)
+    - :beer: タイトル: slack と hubot で bot 作って戯れよう
+    - :beer: 言語とか: :coffee:  ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
+    - :beer: 内容: ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞) ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
+    - :beer: 20分 ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
+    - :beer: 備考: （その他の連絡事項とか)
+      - :beer: ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
+      - :beer: 弊社 [covelline, LLC.](http://covelline.com/)
 
  - [ねおさん](https://twitter.com/noir_neo)
  - TENTOの人
