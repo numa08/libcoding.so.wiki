@@ -22,7 +22,13 @@
       - :beer: ＿|￣| Σ･∴’、-=≡( ՞ਊ ՞)
       - :beer: 弊社 [covelline, LLC.](http://covelline.com/)
 
- - [ねおさん](https://twitter.com/noir_neo)
+ - [:cactus: ねおりん](https://twitter.com/noir_neo)
+    - :cactus: タイトル: （クールなメッチャタイトル）
+    - :cactus: 言語とか: （言語とか）
+    - :cactus: 内容: （好奇心がコードじゃぶじゃぶをここにオーディエンスを煽る書きたくなるような文章が入る）
+    - :cactus: 20分
+    - :cactus: 備考: ネタが思いつかないOR準備してる暇がなかったら、「そのころにはリリースされているであろう(されててくれ…) [saboten](https://saboten.co) :cactus: に Crazy な新機能を実装」に内容を変更してお届けします。
+
  - TENTOの人
  - [kbaba1001](https://twitter.com/kbaba1001)
     - タイトル: （メッチャクールなタイトル）
