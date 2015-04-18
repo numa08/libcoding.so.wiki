@@ -30,6 +30,11 @@
     - :cactus: 備考: ネタが思いつかないOR準備してる暇がなかったら、「そのころにはリリースされているであろう(されててくれ…) [saboten](https://saboten.co) :cactus: に Crazy な新機能を実装」に内容を変更してお届けします。
 
  - [anoato](https://twitter.com/anoato)
+    - タイトル: Scratchハック
+    - 言語とか: 子供用ビジュアル言語Scratch
+    - 内容: 無理やりマルチプレイヤーゲームを作る！
+    - 20分
+
  - [kbaba1001](https://twitter.com/kbaba1001)
     - タイトル: elm :v:('ω':v: )三:v:('ω'):v:三( :v:'ω'):v: 
     - 言語とか: elm :v:('ω':v: )三:v:('ω'):v:三( :v:'ω'):v: 
