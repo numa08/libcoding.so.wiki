@@ -32,7 +32,7 @@
  - [anoato](https://twitter.com/anoato)
     - タイトル: Scratchハック
     - 言語とか: 子供用ビジュアル言語Scratch
-    - 内容: 無理やりマルチプレイヤーゲームを作る！
+    - 内容: 通信対戦格闘ゲーム
     - 20分
 
  - [kbaba1001](https://twitter.com/kbaba1001)
